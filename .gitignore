@@ -1,0 +1,4 @@
+-e *.obj
+*.exe
+*.pdb
+*.ilk
